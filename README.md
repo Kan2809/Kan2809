@@ -36,4 +36,4 @@ Tools: Tableau Public, Excel, Data Cleaning, Calculated Fields,Data Visualizatio
 
 skills: Data cleaning, calculated fields, KPI development, dashboard creation, and business analysis.
 
-Project Link: [UPI_Transaction_Analysis] (https://github.com/Kan2809/PowerBI-Sales_Analysis)
+Project Link: [UPI_Transaction_Analysis] (https://github.com/Kan2809/Tableau_Upi_Transaction_Analysis)
