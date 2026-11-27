@@ -28,3 +28,12 @@ Key Features: KPI cards, sales by category, sales by city, monthly sales trends,
 Skills: Data cleaning, data visualization, dashboard design, and business analysis.
 
 Project Link: [Power BI Sales Analysis] (https://github.com/Kan2809/PowerBI-Sales_Analysis)
+
+
+2. Tableau UPI Transaction Analysis
+
+Tools: Tableau Public, Excel, Data Cleaning, Calculated Fields,Data Visualization
+
+skills: Data cleaning, calculated fields, KPI development, dashboard creation, and business analysis.
+
+Project Link: [UPI_Transaction_Analysis] (https://github.com/Kan2809/PowerBI-Sales_Analysis)
